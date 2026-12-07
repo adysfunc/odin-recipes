@@ -9,6 +9,8 @@ h1{
     color: white;
     font-size: 100px;
     box-sizing: border-box;
+    text-decoration: underline;
+    text-decoration-thickness:10px;
 }
 
 ul{
